@@ -15,7 +15,7 @@ const AboutSection = () => {
                 </div>
 
                 <div className="bg-gray-300 h-[300px] rounded-2xl overflow-hidden">
-                    <img src="/images/about.webp" alt="Nursing" className=" rounded-2xl w-full h-full object-cover" />
+                    <img src="/images/chairman.jpeg" alt="Nursing" className=" rounded-2xl w-full h-full object-contain" />
                 </div>
 
             </div>
